@@ -32,6 +32,7 @@ All tools belong to their respective owners and are linked to their official sit
 | Grammarly | Grammar, tone, and clarity checks | [grammarly.com](https://www.grammarly.com) |
 | Notion AI | Writing and summarizing inside your workspace | [notion.com](https://www.notion.com) |
 | QuillBot | Paraphrasing and summarizing | [quillbot.com](https://quillbot.com) |
+| Sofia | Drafting and scheduling social captions from photos | [sofia-post.com](https://www.sofia-post.com/en) |
 
 ## Research & Knowledge
 
